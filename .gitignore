@@ -1,0 +1,11 @@
+# Large PDF files
+*.pdf
+
+# Generated images
+page_*.png
+
+# Claude internal
+.claude/
+
+# Python cache
+__pycache__/
